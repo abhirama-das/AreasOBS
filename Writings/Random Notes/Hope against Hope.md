@@ -1,0 +1,3 @@
+- The gopis of vrindavana was not alive because of one day they will see krishna, but with the hope that if krishna wants to see us and what if we are not present then krishna will be sad, thus this was the hope.
+- A devotee also practices DS with this mentality that one day krishna will be satisfied by his service, he will give some pleasure to Krishna one day.
+- How we will identify that krishna is satisfied? We will remember krishna, and we can taste His name

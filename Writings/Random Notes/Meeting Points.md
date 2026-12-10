@@ -1,0 +1,3 @@
+- Give list to Sundarani ji for purchasing at one time.
+- No emergency 
+- Guest policy in the ashrama.

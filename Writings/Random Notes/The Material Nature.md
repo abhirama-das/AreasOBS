@@ -1,0 +1,11 @@
+- When he is unaffected by the modes of material nature because he does not claim proprietorship although abiding in a material body, just as the son remains aloof from its reflection on water.
+- But when the soul is under the material nature and false ego she becomes absorbed in material activities and by the influence of false ego he thinks that he is the proprietor of everything.
+- does the turns migration of soul into different species becomes possible by his association with material nature. 
+- because of his mentality of loading over material nature he is material existence condition does not cease just as in a dream he is affected by all sorts of disadvantages.
+- to control once mind and consciousness one has to engage his full polluted consciousness in very serious devotional service with detachment which is now attached to material enjoyment
+	- one should be absorbed in the thought of love of Krishna it is mentioned in Bhakti Ras Amrit Sindhu that one first of all has to become faithful faith is attained by controlling the census either by yoga practice or by following rules regulations in Bhakti yoga.
+- one has to see every living being as equals, without Envy towards anyone yet without intimate connections with anyone. Be grave observe celibacy and offer results to Supreme Lord 
+	- A devoti is concerned with his execution of devotional service and he should therefore mix with devotees only in order to advance his objective he has no business mixing with others, for all though he does not see anyone as his enemy his dealings are only with persons who engage in devotional service. 
+	- if bhai predestination one is put into a certain condition of life which is not very prosperous he should simply try to utilise is valuable time to advance in Krishna consciousness.
+	- one should not be accessively eager to satisfy the tongue and it that which is not meant for humanity. Devotee should eat only food which is offered to Lord 
+	- 
