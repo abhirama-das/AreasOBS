@@ -1,0 +1,4 @@
+07:38 2026-06-21 #Vaisanavas
+- When many people sees us in Vaisanava dress some of them give respect but most of them thinks that we are different, even some Hindu thinks we are of other religions.
+- But when someone approach us or we approach them and have some talks then he/she admits that they had wrong conceptions before the conversation.
+- We are the same people or more than their standards now spiritually, as people of modern age has forgotten their very basic cultural habits for instance the time for leaving the bed and get up in the morning. Because they have forgotten even the basic habits and they see us preforming that act, they think we are different, but originally we are completed and they are lacking something from their culture.

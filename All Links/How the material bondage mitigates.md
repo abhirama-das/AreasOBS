@@ -1,0 +1,4 @@
+ref : SB 5.1.35 purport
+- The change what is visible to us is the change of Gross body, but if the subtle body which we have is changed, we cannot see it, but it changes.
+- And the change of Gross body is Conducted by the subtle body, as after the destruction of gross body, the subtle body takes the living beings to different gross body.
+- In the subtle body, the mind is predominant, and **therefore if one’s mind is always absorbed in remembering the activities or the lotus feet of the Lord, he is to be understood to have already changed his present body and become purified.** Therefore it is irrefutable that a candala, or any fallen or lowborn person, can become a brahmana simply by the method of bona fide initiation. ^e15a2b

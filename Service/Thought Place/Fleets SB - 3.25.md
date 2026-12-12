@@ -1,0 +1,35 @@
+- The [[spiritual master]] gives his disciples transcendental eye, and only by his mercy one can be free from this material world. ref : SB 3.25.9
+- Because of the false ego, the living is put into illusion by the potency of Supreme Lord. ref : SB 3.25.10
+	- Because of sinful activity we become attracted by the illusion of the material attachments and we think we are this body and things related to the body are ours.
+- Taking shelter of the supreme lord is the only solution as He is the person who is like axe who can cut the tree of material existence.
+	- Attachment of this material world because of false purusa who wants to enjoy the prakriti, and wants to take position of a enjoyer.
+	- The real dharma is to engaged in the Loving service of the Supreme Lord.
+- The supreme lord is greatly satisfied when one desires to get free from this material world. ref : SB 3.25.12
+- The highest yoga system which meant for ultimate benefit of living being which relates supreme with the living being that causes detachment from duality of this material world. ref SB 3.25.13
+- The stage is conditioned when attracted to the material modes and when when attached to the supreme the consciousness is liberated. ref : SB 3.25.15
+	- ?? When one thinks that material objects are meant for their enjoyment then consciousness is polluted and they are attracted by the material objects. This results in the increment of lust and greed.
+- When one is free from the concept of Me and Mine then only he can be liberated from the material existence. ref :SB 3.25.16
+	- BSST - When one person approached him that he has seen Krishna on the bank of yamuna, then BSST said if you are still seeing this material existence then you have not seen the son of Nanda Maharaja.
+	- If one himself is situated in the transcendental stage then only Krishna is Visible.
+- The default nature of soul is self effulgent and never fragmented. ref SB 3.25.17
+	- The impersonalists says that all living are the fragmented part of supreme lord is proved her wrong, the soul remains eternally in his effulgent and non fragmented part as the particles of sun, they exists from the time the sun exists.
+- In the position of self realisation one still practices devotional service equipped with knowledge and renunciation and sees everything in right perspective and material influence acts less powerfully on them. ref SB 3.25.18
+	- Without knowledge one cannot have realisation. The realisation that one is infinitesimal part of the supreme makes him unattached to material conditioned life. This is the beginning of Devotional service.
+- Without Devotional service knowledge and detachment are of no use. ref SB 3.25.19
+	- Devotional service is so powerful that by one's service attitude everything is revealed.
+- Those who are learned knows that material attachment is the greatest entanglement of spirit soul. ref SB 3.25.20
+	- Simply attachment should be transferred. 
+	- Attachment to the devotees means attachment to the service of the lord, as sadhu will teach us how to become a devotee of the lord and as sincere servitor.
+- The sadhus possess some important qualities that is mentioned here in this verse. ref SB 3.25.21
+- The sadhus who possesses the qualities mentioned above will surely counteract the precious effects of material attachments. ref SB 3.25.24
+- Association with the devotees means association with the Lord Himself. Those who make association develops the consciousness for rendering service to the Lord. ref SB 3.25.25
+- It is sure that by performing Devotional service one will surely get distaste from sense gratification and this is the best yoga practice and also one is able to control the mind. ref : SB 3.25.26
+- How one can get the association of the supreme lord in this life : ref SB 3.25.27
+	- Not engaging in the service of the material nature
+	- Practicing supreme yoga, Devotional service
+	- Fix mind on the supreme lord.
+- Senses are the symbolic representation of the demigods and mind is the controller of senses which represents the supreme lord. Senses are naturally inclined to serve under someone and mind is naturally inclined to serve. ref SB 3.25.32
+	- Devotional service should be performed without any motive then it will automatically dissolve all the subtle body as the stomach digests all we eat.
+- In spite of unwillingness a devotee attains liberation without separate endeavour. ref SB 3.25.36
+- Although a devotee desires nothing but he gets everything even in this life. ref SB 3.25.37
+- Who resorts to any other shelter, for them the fear of birth and death can never be forshaken.
