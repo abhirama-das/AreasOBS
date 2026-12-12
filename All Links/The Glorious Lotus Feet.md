@@ -1,1 +1,0 @@
-- **तदङ्घ्रिरजसा जितषड्गुणानाम् ।** - Those who has taken the shelter of the dust particles of the lotus feet of the Supreme Lord can conquer the six changes that are influenced by the material modes.

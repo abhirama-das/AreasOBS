@@ -1,2 +1,0 @@
-- From imperfection, purity will come out. - pg4pr2lst
-- In alankara sastra kurmadeva is described as the deity of adbhuta rasa, a mellow of wonder that makes other rasas ever newly wonderful. Thus Bimala Prasada's Worship of Kurma had a deep import. - pg9footnote

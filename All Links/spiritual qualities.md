@@ -1,3 +1,0 @@
-- Like the ocean of spiritual bliss
-- Pure, eternal, most merciful, most blissful, the absolute truth, cause of all causes....
-- He is blissful, unlimited, unchangeable, eternally manifest, unknown through the Vedas, and transcendental to the modes of material nature.

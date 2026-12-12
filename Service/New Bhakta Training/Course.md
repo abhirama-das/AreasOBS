@@ -1,2 +1,0 @@
-- [[Bhakti Rasamrita Sindhu]]
-- 

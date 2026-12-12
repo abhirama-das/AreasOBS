@@ -1,5 +1,0 @@
-- Krishna is always with us in all species of life in the form of Supersoul
-- We are not able to see the supreme lord because we are very busy in tasting the different fruits of material world, but we also need to know the technique
-- In the process of DS there is no need to call lord, as He is automatically present with us always. As we are on the path of Love SB 2.2.6
-- As we never invite our family, but relative and we send them back.
-- We chant the name of lord as He is with us and to take His attention we cry while chanting His name, as a child cries for mother.
