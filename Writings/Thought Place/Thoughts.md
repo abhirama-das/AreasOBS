@@ -1,1 +1,2 @@
-- In childhood we used to play and fight with a play called Lattoo. Although they are dead but we see them fighting and acted as we are fighting. This is ignorance
+- In childhood we used to play and fight with a play called Lattoo. Although they are dead but we see them fighting and acted as we are fighting. This is ignorance.
+- In all condition one can please the Lord, as Bharata Maharaj during his King position worshiped the Lord with all paraphernalia but at the forest he worshiped the lord as possible for him to serve, and the Lord was as pleased as before. *SB 5.7.8 class by HG SSP - 13/11/26.*
