@@ -31,4 +31,6 @@ SB 5.7.12 HG ANP 2026-12-17
 - One of important purpose of devotees association is *anartha nivritti* , and those who think they will stay and home and advance, then anartha will remain and thus advancement will be hampered.
 -  If one wants to cross the ocean then must leave aside the heavy load, else he will get sinked by his anarthas.
 - Attachment with right things with wrong attitude is is also bad.
+
+2026-12-26 08:07
 - 
