@@ -32,5 +32,10 @@ SB 5.7.12 HG ANP 2026-12-17
 -  If one wants to cross the ocean then must leave aside the heavy load, else he will get sinked by his anarthas.
 - Attachment with right things with wrong attitude is is also bad.
 
-2026-12-26 08:07
+2026-12-27 08:06
+Lecture on Disappearence of Srila Bhaktisiddhanta Saraswati Thakur (Vaikuntha Divas)
+- Appearance and Disappearence of pure devotees are like sunrise and sunset.
+- We can try to understand the teachings of Pure devotees by their *Lila, Vilas and Upadesh*.
+
+2026-12-28 07:50
 - 

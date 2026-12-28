@@ -33,7 +33,6 @@
 	2. Sunday Feast Program
 	3. Instagosthis
 	4. Festivals and Marathon 
-
 #### Istagosthis
 The bhaktas should regard istagosthis meetings as an enjoyable change of pace, a devotee to ask questions, eradicate doubts and learn things they can immediately apply.
 The subjects can be discussed :
