@@ -1,0 +1,9 @@
+- By reading this verse we can relate this to the same condition as when one is attracted towards some women, he almost do the same things.
+- As we saw some chapters back, how Maharaja Agnidhara was attracted towards Pramloca apsara.
+- We can learn a lesson here that one can get attracted towards anything, if we contemplate on that subject, irrespective of its form, content or behaviour.
+- Bharata maharaja left his kingly palace but got attracted to this very insignificant creature in forest, because of constantly thinking about it.  
+- *Dhyayanto visayan pumsah* 
+- We all have experienced this, sometimes very attractive things do not attract us, but sometimes one gets attracted to very very insignificant things and it did many fall downs from the spiritual planes.
+- SP says, if we give up our staunch following of rules and regulations then we are attracted to the material distractions and as because of our lack of spiritual strength we fall down from our positions.
+- SP gives the reason of this as the king started to neglect his spiritual practices, and thus this caused his attachment to the deer.
+- We can also learn a lesson that one cannot attain the lord only out of renunciation. We need mercy of the Lord.

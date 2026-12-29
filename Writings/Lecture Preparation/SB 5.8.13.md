@@ -20,6 +20,11 @@ The difference exists in this material world out of modes of nature and attachme
 Attachment makes on blind. This creates *distraction from purpose, lamentation after losing, dependency*
 When on sees everything is relations to the supreme lord, then it is always blissful, else full of miseris.
 The concept of false and real renunciation.
+Certainly one can see the lord, but it requires some qualification : *tvam akincana gocara, matkrite tyakta karmanas, pasyanti te me....*
+One day we must give up all the attachments by the force of time. As time drives away everything as the winds drive aways the clouds.
+Hearing will purify and will cut all the attachments within our heart.
+We want to be controller, thus as a result we increase out material worldly relations.
+We should desire to serve not the way we want to serve.
 
 If one is attached to even very insignificant thing in this world then he must has to come and take birth, and it may be his cause of falling down from the spiritual positions.
 
