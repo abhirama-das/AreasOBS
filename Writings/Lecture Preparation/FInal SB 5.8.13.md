@@ -50,6 +50,9 @@ Those who are challenging the lord are all son of pig, wants to taste the nectar
 BSST as licking the jar of honey from outside. Because the reason is that they do not want to see the lord, they just want to fulfil their curiousity. They want to be attached to this world.
 
 #### The effects of neglecting rules and regulations
+तावत् कर्माणि कुर्वीत न निर्विद्येत यावता ।  
+मत्कथाश्रवणादौ वा श्रद्धा यावन्न जायते ॥ ९ ॥
+
 In verse eight, SP writes that Bharata maharaj out of attraction for the deer started to neglect his spiritual activities. One is sure to get attracted by something, this is the default position of a living being, but one should direct his attraction in the right direction.
 The neglecting attitude of the king made him weak spiritually, thus the material attraction dominated him and he got so much attached to it.
 If one wants to advance spiritually then must observe the rules and regulations very strictly else he will surely fall from his position.
