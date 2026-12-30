@@ -38,4 +38,3 @@ It was very dangerous for Bharata Mahārāja to sacrifice all his regulative pri
 
 One should always remember for what purpose he is neglecting the rules and regulations? If there is no valid reason, then this act will surely make its dangerous effect.
 
-SP : If we give up our own spiritual activities and simply become concerned with the bodily comforts of others, we will fall into a dangerous position.
