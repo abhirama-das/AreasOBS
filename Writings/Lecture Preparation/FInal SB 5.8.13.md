@@ -17,6 +17,9 @@ Relative truth in this world, Absolute truth in the Supreme Lord. False attachme
 One whose worldly attachment is nil, then only he can attain the lord as Kunti maharani says : **Tvam akincana gocara**
 
 #### One cannot attain the lord by renunciation or something else other than Devotional Service
+भक्त्याहमेकया ग्राह्य: श्रद्धयात्मा प्रिय: सताम् ।  
+भक्ति: पुनाति मन्निष्ठा श्वपाकानपि सम्भवात् ॥ २१ ॥
+
 Bharata maharaja left kingly opulence, but in forest he got attracted to very insignificant deer. He left his beautiful wife and everything as stool.
 
 Thus just by renunciation one cannot attain the love of lord, one may still fall down from his position.
