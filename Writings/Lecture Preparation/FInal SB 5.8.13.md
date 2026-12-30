@@ -21,7 +21,19 @@ Bharata maharaja left kingly opulence, but in forest he got attracted to very in
 
 Thus just by renunciation one cannot attain the love of lord, one may still fall down from his position.
 
-Today everyone wants to attain the lord by their endeavour. They challenge that by their particular act the lord should appear in front of them, else the lord does not exist. This is foolishness. God is a person and you can talk, see and walk with him as pure devotees do : **pasyanti te me ruciranamya santah**, but you must be qualified, free from all other material engagements and attachment **mayi ananyena bhavena...**
+Today everyone wants to attain the lord by their endeavour. They challenge that by their particular act the lord should appear in front of them, else the lord does not exist. This is foolishness. God is a person and you can talk, see and walk with him as pure devotees do : **pasyanti te me ruciranamya santah**, but you must be qualified, free from all other material engagements and attachment **mayi ananyena bhavena...** 
+
+स वेद धातु: पदवीं परस्य  
+दुरन्तवीर्यस्य रथाङ्गपाणे: ।  
+योऽमायया सन्ततयानुवृत्त्या  
+भजेत तत्पादसरोजगन्धम् ॥ ३८ ॥
+
+श‍ृण्वन्ति गायन्ति गृणन्त्यभीक्ष्णश:  
+स्मरन्ति नन्दन्ति तवेहितं जना: ।  
+त एव पश्यन्त्यचिरेण तावकं  
+भवप्रवाहोपरमं पदाम्बुजम् ॥ ३६ ॥
+
+1.3.38, 1.8.36, 
 
 ***vox dei vox populi*: “The voice of the people is the voice of God.”**
 Popular opinion is not the God's opinion, but God's opinion should be the opinion of all people.
@@ -46,30 +58,30 @@ SP : If we give up our own spiritual activities and simply become concerned with
 
 #### All attachment will be destroyed by Time
 All those who are averse to the supreme lord, thinks that they will remain permanent in this world and enjoy.
+सर्वं कालकृतं मन्ये भवतां च यदप्रियम् ।  
+सपालो यद्वशे लोको वायोरिव घनावलि: ॥ १४ ॥
+
+एवं गृहेषु सक्तानां प्रमत्तानां तदीहया ।  
+अत्यक्रामदविज्ञात: काल: परमदुस्तर: ॥ १७ ॥
+
+1.9.14,1.13.17
+
 This false hope is surely get destroyed by the influence of time as clouds scatters by the influence of the wind.
 Time is very strong, it will continue to pass, if you are practicing sincerely then you will progress, else fall from your position.
 Time is more important than money. BSST - by engaging in service one can attain the supreme lord, by money one only get entangled in this world.
 
 #### The solution is to increase attachment for the Supreme Lord.
 All attachment can be destroyed only when one is attached to supreme lord. Thus by hearing and discussing one increases his attachment to the supreme lord.
+श‍ृण्वतां स्वकथा: कृष्ण: पुण्यश्रवणकीर्तन: ।  
+हृद्यन्त:स्थो ह्यभद्राणि विधुनोति सुहृत्सताम् ॥ १७ ॥
 
+भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशया: ।  
+क्षीयन्ते चास्य कर्माणि द‍ृष्ट एवात्मनीश्वरे ॥ २१ ॥
 
+अनर्थोपशमं साक्षाद्भक्तियोगमधोक्षजे ।  
+लोकस्याजानतो विद्वांश्चक्रे सात्वतसंहिताम् ॥ ६ ॥
 
+यस्यां वै श्रूयमाणायां कृष्णे परमपूरुषे ।  
+भक्तिरुत्पद्यते पुंस: शोकमोहभयापहा ॥ ७ ॥
 
-
-
-
-- Thus we must have to develop the attachment towards the supreme lord.
-- By reading this verse we can relate this to the same condition as when one is attracted towards some women, he almost do the same things.
-- There are a lot of incident in the scriptures about this, saubhari muni attracted to the fish, and he fall down from his position, we also saw the story of visvamitra muni.
-- Story of a king who got sword by Indra and became cause of his fall down.
-	In Ramayana Aranaya kanda 9.16-24, Sita devi says a story :
-		One time there was a saint in forest, who was engaged in the austerity and penance. One day King Indra came and gave him a sword to protect it. Later the saint started to carry it whenever he went to forest to take something for his worship. Later he started to use it and gradually he became violent, thus went to hell.
-- As we saw some chapters back, how Maharaja Agnidhara was attracted towards Pramloca apsara.
-- We can learn a lesson here that one can get attracted towards anything, if we contemplate on that subject, irrespective of its form, content or behaviour.
-- Bharata maharaja left his kingly palace but got attracted to this very insignificant creature in forest, because of constantly thinking about it.  
-- *Dhyayanto visayan pumsah* 
-- We all have experienced this, sometimes very attractive things do not attract us, but sometimes one gets attracted to very very insignificant things and it did many fall downs from the spiritual planes.
-- SP says, if we give up our staunch following of rules and regulations then we are attracted to the material distractions and as because of our lack of spiritual strength we fall down from our positions.
-- SP gives the reason of this as the king started to neglect his spiritual practices, and thus this caused his attachment to the deer.
-- We can also learn a lesson that one cannot attain the lord only out of renunciation. We need mercy of the Lord.
+1.2.17,21,1.7.6,1.7.7,
